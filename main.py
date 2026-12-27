@@ -1,13 +1,12 @@
 import os
 
 TEXT = (
-    "Dear colleagues, kindly cover your lunch, wipe splatters, "
-    "and take leftovers home — thank you! Our microwave reheats lunch, "
-    "not fish perfume or soup graffiti."
+    "Please cover your lunch, with thanks — my ceiling knows "
+    "everyone's curry by heart and would love to retire with dignity."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
